@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rhalf Augusto Da Silva | Técnico em TI e Gestor de TI</title>
+    <meta name="description" content="Portfólio profissional de Rhalf Augusto Da Silva, Técnico em TI e Gestor de TI em Campinas SP. Conheça minha experiência, habilidades e projetos.">
+    <meta property="og:title" content="Rhalf Augusto Da Silva | Portfólio Profissional">
+    <meta property="og:description" content="Técnico em TI e Gestor de TI. Experiência em tecnologia, manutenção de equipamentos e desenvolvimento de soluções.">
+    <meta property="og:image" content="https://SEU-PROJETO.vercel.app/img/perfil.jpg">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta name="theme-color" content="#ffffff">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+        :root {
+            --primary: #2563EB;
+            --accent: #0284C7;
+            --background: #FFFFFF;
+            --surface: #F8FAFC;
+            --text: #172033;
+            --text-secondary: #475569;
+            --border: #E2E8F0;
+            --tag-bg: #EFF6FF;
+            --tag-text: #1D4ED8;
+            --font-title: 'Montserrat', sans-serif;
+            --font-body: 'Open Sans', sans-serif;
+            --container: 1120px;
+            --radius: 10px;
+            --transition: 0.25s ease;
+        }
+
+        [data-theme="dark"] {
+            --primary: #60A5FA;
+            --accent: #38BDF8;
+            --background: #0F172A;
+            --surface: #172338;
+            --text: #F1F5F9;
+            --text-secondary: #CBD5E1;
+            --border: #334155;
+            --tag-bg: #1E3A5F;
+            --tag-text: #BFDBFE;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 90px;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.7;
+            transition: background var(--transition), color var(--transition);
+            overflow-x: hidden;
+        }
+
+        a { color: inherit; text-decoration: none; }
+        button { font: inherit; }
+        button:focus-visible, a:focus-visible {
+            outline: 3px solid var(--accent);
+            outline-offset: 4px;
+        }
+        img { max-width: 100%; display: block; }
+
+        .container {
+            width: min(90%, var(--container));
+            margin: 0 auto;
+        }
+
+        .section {
+            padding: 100px 0;
+            border-bottom: 1px solid var(--border);
+            scroll-margin-top: 75px;
+        }
+
+        .section-heading { margin-bottom: 45px; }
+
+        .section-label {
+            color: var(--primary);
+            font-size: 0.78rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: var(--font-title);
+            line-height: 1.25;
+        }
+
+        .section-heading h2 {
+            font-size: clamp(2rem, 4vw, 2.8rem);
+            font-weight: 800;
+            letter-spacing: -1.5px;
+        }
+
+        .section-heading p {
+            color: var(--text-secondary);
+            margin-top: 12px;
+            max-width: 620px;
+        }
+
+        /* MENU */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: var(--background);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .navbar {
+            min-height: 76px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .logo {
+            font-family: var(--font-title);
+            font-weight: 800;
+            font-size: 1.25rem;
+            letter-spacing: -0.8px;
+        }
+
+        .logo span { color: var(--primary); }
+        .nav-actions { display: flex; align-items: center; gap: 28px; }
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 27px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--text-secondary);
+            transition: color var(--transition);
+        }
+
+        .nav-links a:hover { color: var(--primary); }
+
+        .icon-button {
+            width: 40px;
+            height: 40px;
+            border: 1px solid var(--border);
+            border-radius: 50%;
+            background: var(--surface);
+            color: var(--text);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .icon-button:hover { color: var(--primary); border-color: var(--primary); }
+        .menu-toggle { display: none; }
+
+        /* BOTÕES */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            padding: 13px 23px;
+            border: 1px solid var(--primary);
+            border-radius: 7px;
+            font-weight: 700;
+            font-size: 0.88rem;
+            transition: var(--transition);
+            cursor: pointer;
+        }
+
+        .btn-primary { background: var(--primary); color: #FFFFFF; }
+        .btn-primary:hover {
+            background: #1D4ED8;
+            border-color: #1D4ED8;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline { color: var(--primary); background: transparent; }
+        .btn-outline:hover {
+            background: var(--tag-bg);
+            transform: translateY(-2px);
+        }
+
+        /* HERO */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 130px 0 90px;
+        }
+
+        .hero-content { max-width: 850px; }
+
+        .hero-location {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            margin-bottom: 25px;
+        }
+
+        .hero-location i { color: var(--primary); }
+
+        .hero h1 {
+            font-size: clamp(2.8rem, 7.5vw, 5.8rem);
+            font-weight: 800;
+            line-height: 1.08;
+            letter-spacing: -4px;
+            max-width: 850px;
+        }
+
+        .hero h1 span { color: var(--primary); }
+
+        .hero-role {
+            font-size: clamp(1.15rem, 2.5vw, 1.55rem);
+            color: var(--text-secondary);
+            font-weight: 600;
+            margin-top: 24px;
+        }
+
+        .hero-description {
+            max-width: 620px;
+            color: var(--text-secondary);
+            font-size: 1.05rem;
+            margin-top: 18px;
+        }
+
+        .hero-buttons { display: flex; flex-wrap: wrap; gap: 13px; margin-top: 35px; }
+        .hero-note { margin-top: 30px; color: var(--text-secondary); font-size: 0.82rem; }
+
+        /* SOBRE */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: start;
+        }
+
+        .about-highlight { border-left: 3px solid var(--primary); padding-left: 24px; }
+        .about-highlight h3 { font-size: 1.45rem; margin-bottom: 15px; }
+        .about-highlight p, .about-text p { color: var(--text-secondary); }
+        .about-text p { margin-bottom: 17px; }
+
+        /* HABILIDADES */
+        .skills-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 25px; }
+
+        .skill-group {
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 28px;
+        }
+
+        .skill-group h3 { font-size: 1.15rem; margin-bottom: 20px; }
+        .skill-group h3 i { color: var(--primary); margin-right: 9px; }
+        .tags { display: flex; flex-wrap: wrap; gap: 10px; }
+
+        .tag {
+            display: inline-block;
+            padding: 7px 12px;
+            border-radius: 5px;
+            background: var(--tag-bg);
+            color: var(--tag-text);
+            font-size: 0.79rem;
+            font-weight: 700;
+        }
+
+        .tag-accent { background: #E0F2FE; color: #075985; }
+        [data-theme="dark"] .tag-accent { background: #164E63; color: #BAE6FD; }
+
+        /* PROJETOS */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 25px;
+        }
+
+        .project-card {
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            overflow: hidden;
+            background: var(--background);
+            transition: border-color var(--transition);
+        }
+
+        .project-card:hover { border-color: var(--primary); }
+
+        .project-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            object-position: center;
+            border-bottom: 1px solid var(--border);
+            background: var(--surface);
+        }
+
+        .project-content { padding: 25px; }
+        .project-content h3 { font-size: 1.2rem; margin-bottom: 12px; }
+        .project-content p { color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 18px; }
+        .project-content .tags { margin-bottom: 23px; }
+
+        .project-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            font-size: 0.88rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .project-link:hover { color: var(--accent); }
+
+        /* EXPERIÊNCIA */
+        .timeline {
+            max-width: 800px;
+            border-left: 2px solid var(--border);
+            margin-left: 9px;
+            padding-left: 30px;
+        }
+
+        .timeline-item { position: relative; padding-bottom: 35px; }
+        .timeline-item:last-child { padding-bottom: 0; }
+
+        .timeline-item::before {
+            content: "";
+            position: absolute;
+            left: -38px;
+            top: 6px;
+            width: 13px;
+            height: 13px;
+            border-radius: 50%;
+            background: var(--primary);
+            border: 3px solid var(--background);
+            outline: 1px solid var(--primary);
+        }
+
+        .timeline-date { color: var(--primary); font-size: 0.85rem; font-weight: 700; margin-bottom: 7px; }
+        .timeline-item h3 { font-size: 1.2rem; margin-bottom: 5px; }
+        .timeline-company { color: var(--text-secondary); font-weight: 600; font-size: 0.9rem; margin-bottom: 12px; }
+        .timeline-item p { color: var(--text-secondary); font-size: 0.92rem; }
+
+        /* CONTATO */
+        .contact-section { text-align: center; }
+        .contact-section .section-heading { margin-bottom: 30px; }
+        .contact-section .section-heading p { margin: 15px auto 0; }
+
+        .contact-message {
+            font-family: var(--font-title);
+            font-weight: 700;
+            font-size: clamp(1.25rem, 3vw, 1.8rem);
+            margin-bottom: 35px;
+        }
+
+        .contact-list { display: flex; justify-content: center; flex-wrap: wrap; gap: 15px; }
+
+        .contact-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 11px;
+            border: 1px solid var(--border);
+            padding: 15px 20px;
+            border-radius: 7px;
+            font-weight: 600;
+            font-size: 0.88rem;
+            transition: var(--transition);
+        }
+
+        .contact-link i { color: var(--primary); font-size: 1.15rem; }
+        .contact-link:hover { border-color: var(--primary); color: var(--primary); }
+
+        /* RODAPÉ */
+        .footer { padding: 28px 0; }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .footer p { font-size: 0.83rem; color: var(--text-secondary); }
+        .back-top { color: var(--primary); font-size: 0.85rem; font-weight: 700; }
+        .back-top:hover { color: var(--accent); }
+
+        /* ANIMAÇÕES */
+        .reveal {
+            opacity: 0;
+            transform: translateY(18px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .reveal.visible { opacity: 1; transform: translateY(0); }
+
+        /* TABLET E MOBILE */
+        @media (max-width: 900px) {
+            .nav-links { gap: 15px; }
+            .nav-links a { font-size: 0.78rem; }
+            .about-grid { gap: 35px; }
+        }
+
+        @media (max-width: 760px) {
+            .navbar { min-height: 68px; }
+            .menu-toggle { display: inline-flex; align-items: center; justify-content: center; }
+            .nav-actions { gap: 10px; }
+
+            .nav-links {
+                position: absolute;
+                top: 68px;
+                left: 0;
+                width: 100%;
+                background: var(--background);
+                border-bottom: 1px solid var(--border);
+                padding: 20px 5%;
+                display: none;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 0;
+            }
+
+            .nav-links.active { display: flex; }
+            .nav-links li { width: 100%; }
+            .nav-links a { display: block; padding: 12px 0; width: 100%; font-size: 0.92rem; }
+            .hero { min-height: auto; padding: 150px 0 85px; }
+            .hero h1 { letter-spacing: -2px; }
+            .section { padding: 75px 0; }
+            .about-grid, .skills-grid, .projects-grid { grid-template-columns: 1fr; }
+            .about-grid { gap: 30px; }
+            .project-image { height: 230px; }
+            .footer-content { flex-direction: column; text-align: center; }
+        }
+
+        @media (max-width: 420px) {
+            .hero h1 { font-size: 2.55rem; }
+            .hero-buttons { flex-direction: column; align-items: stretch; }
+            .hero-buttons .btn { width: 100%; }
+            .contact-list { flex-direction: column; }
+            .contact-link { width: 100%; }
+            .skill-group { padding: 22px; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+            .reveal { opacity: 1; transform: none; }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <nav class="navbar container" aria-label="Menu principal">
+            <a href="#inicio" class="logo">Rhalf<span>.</span></a>
+
+            <div class="nav-actions">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre mim</a></li>
+                    <li><a href="#habilidades">Habilidades</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="#experiencia">Experiência</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+
+                <button class="icon-button" id="themeToggle" type="button"
+                    aria-label="Alternar tema claro e escuro" title="Alternar tema">
+                    <i class="fa-solid fa-moon" id="themeIcon" aria-hidden="true"></i>
+                </button>
+
+                <button class="icon-button menu-toggle" id="menuToggle" type="button"
+                    aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
+                    <i class="fa-solid fa-bars" aria-hidden="true"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="container hero-content reveal">
+                <div class="hero-location">
+                    <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                    Campinas, São Paulo – Brasil
+                </div>
+
+                <h1>Rhalf Augusto<br><span>Da Silva.</span></h1>
+                <p class="hero-role">Técnico em TI | Gestor de TI</p>
+                <p class="hero-description">
+                    Tecnologia, gestão e soluções práticas para conectar pessoas,
+                    otimizar processos e manter a tecnologia funcionando com
+                    eficiência e segurança.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projetos" class="btn btn-primary">
+                        <i class="fa-solid fa-folder-open" aria-hidden="true"></i>
+                        Ver projetos
+                    </a>
+                    <a href="#contato" class="btn btn-outline">
+                        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                        Fale comigo
+                    </a>
+                    <a href="documentos/curriculo.pdf" class="btn btn-outline"
+                       target="_blank" rel="noopener noreferrer">
+                        <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
+                        Currículo PDF
+                    </a>
+                </div>
+
+                <p class="hero-note">
+                    Experiência em gestão de TI, manutenção de equipamentos e
+                    desenvolvimento de soluções.
+                </p>
+            </div>
+        </section>
+
+        <section class="section" id="sobre">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-label">Apresentação</span>
+                    <h2>Sobre mim</h2>
+                    <p>Tecnologia precisa funcionar, facilitar e gerar confiança.</p>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-highlight reveal">
+                        <h3>Tecnologia com eficiência, segurança e confiabilidade.</h3>
+                        <p>
+                            Minha atuação na área de Tecnologia da Informação está
+                            relacionada à busca por soluções que simplifiquem o
+                            dia a dia de pessoas e empresas.
+                        </p>
+                    </div>
+
+                    <div class="about-text reveal">
+                        <p>
+                            Em um mundo onde a tecnologia é essencial, acredito
+                            que contar com soluções confiáveis faz toda a diferença.
+                        </p>
+                        <p>
+                            Minha experiência envolve manutenção preventiva,
+                            corretiva e preditiva de computadores e periféricos,
+                            além do suporte técnico necessário para manter os
+                            equipamentos em funcionamento.
+                        </p>
+                        <p>
+                            Também desenvolvo aplicações voltadas ao atendimento
+                            de demandas de clientes e empresas, buscando soluções
+                            simples, objetivas e eficientes.
+                        </p>
+                        <p>
+                            Como Gestor de TI, valorizo a organização, a
+                            confiabilidade e a utilização da tecnologia como
+                            ferramenta para melhorar processos e atender
+                            necessidades reais.
+                        </p>
+                        <p>
+                            Meu objetivo é contribuir para que pessoas e
+                            organizações utilizem a tecnologia com tranquilidade,
+                            desempenho e segurança.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="habilidades">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-label">Conhecimentos</span>
+                    <h2>Habilidades</h2>
+                    <p>
+                        Conhecimentos técnicos e competências aplicadas à área
+                        de Tecnologia da Informação.
+                    </p>
+                </div>
+
+                <div class="skills-grid">
+                    <article class="skill-group reveal">
+                        <h3><i class="fa-solid fa-laptop-code" aria-hidden="true"></i>
+                            Conhecimentos técnicos</h3>
+                        <div class="tags">
+                            <span class="tag">Manutenção preventiva</span>
+                            <span class="tag">Manutenção corretiva</span>
+                            <span class="tag">Manutenção preditiva</span>
+                            <span class="tag">Computadores</span>
+                            <span class="tag">Periféricos</span>
+                            <span class="tag">Desenvolvimento de aplicações</span>
+                            <span class="tag">Power BI</span>
+                            <span class="tag">Dashboards</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-group reveal">
+                        <h3><i class="fa-solid fa-users" aria-hidden="true"></i>
+                            Competências profissionais</h3>
+                        <div class="tags">
+                            <span class="tag tag-accent">Gestão de TI</span>
+                            <span class="tag tag-accent">Suporte técnico</span>
+                            <span class="tag tag-accent">Resolução de problemas</span>
+                            <span class="tag tag-accent">Atendimento a clientes</span>
+                            <span class="tag tag-accent">Soluções para empresas</span>
+                            <span class="tag tag-accent">Eficiência operacional</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="projetos">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-label">Portfólio</span>
+                    <h2>Projetos em destaque</h2>
+                    <p>
+                        Alguns trabalhos e soluções desenvolvidos na área de
+                        tecnologia e análise de informações.
+                    </p>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="project-card reveal">
+                        <img src="img/Eletronicos.png"
+                             alt="Dashboard de análise de estoque de produtos eletrônicos"
+                             class="project-image" loading="lazy">
+                        <div class="project-content">
+                            <h3>Dashboard Eletrônicos Terabyte</h3>
+                            <p>
+                                Dashboard para análise e acompanhamento dos
+                                estoques nas unidades de vendas, facilitando a
+                                visualização das informações.
+                            </p>
+                            <div class="tags">
+                                <span class="tag">Dashboard</span>
+                                <span class="tag">Análise de dados</span>
+                            </div>
+                            <a href="#" class="project-link" target="_blank"
+                               rel="noopener noreferrer">
+                                Ver projeto
+                                <i class="fa-solid fa-arrow-up-right-from-square"
+                                   aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <img src="img/Condominio.png"
+                             alt="Dashboard de controle de moradores e veículos de condomínio"
+                             class="project-image" loading="lazy">
+                        <div class="project-content">
+                            <h3>Dashboard Condomínio Palmeiras</h3>
+                            <p>
+                                Dashboard para análise e controle de moradores
+                                e veículos no condomínio, com relatórios de
+                                diferentes tipos de ocorrências.
+                            </p>
+                            <div class="tags">
+                                <span class="tag">Power BI</span>
+                                <span class="tag">Dashboard</span>
+                                <span class="tag">Relatórios</span>
+                            </div>
+                            <a href="#" class="project-link" target="_blank"
+                               rel="noopener noreferrer">
+                                Ver projeto
+                                <i class="fa-solid fa-arrow-up-right-from-square"
+                                   aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="experiencia">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-label">Trajetória profissional</span>
+                    <h2>Experiência</h2>
+                    <p>Minha atuação profissional na área de Tecnologia da Informação.</p>
+                </div>
+
+                <div class="timeline">
+                    <article class="timeline-item reveal">
+                        <div class="timeline-date">2002</div>
+                        <h3>Gestor em TI</h3>
+                        <div class="timeline-company">SCIENTIA TI</div>
+                        <p>
+                            Atuação em manutenção e conserto de impressoras,
+                            computadores desktop e notebooks, contribuindo
+                            para o funcionamento e a confiabilidade dos equipamentos.
+                        </p>
+                    </article>
+                    <!-- Adicione outras experiências aqui quando necessário. -->
+                </div>
+            </div>
+        </section>
+
+        <section class="section contact-section" id="contato">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-label">Vamos conversar</span>
+                    <h2>Entre em contato</h2>
+                    <p>
+                        Estou disponível para conversar sobre tecnologia,
+                        projetos e oportunidades profissionais.
+                    </p>
+                </div>
+
+                <div class="reveal">
+                    <p class="contact-message">
+                        Tecnologia eficiente e acessível é o nosso negócio.
+                    </p>
+
+                    <div class="contact-list">
+                        <a href="mailto:rhalfaugusto@gmail.com,rhalfaugusto@hotmail.com,rhalfaugusto@scientia-ti.com.br"
+                           class="contact-link">
+                            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                            E-mail
+                        </a>
+
+                        <a href="https://wa.me/5519997559268"
+                           class="contact-link" target="_blank"
+                           rel="noopener noreferrer">
+                            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                            WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>© 2026 Rhalf Augusto Da Silva. Todos os direitos reservados.</p>
+            <a href="#inicio" class="back-top">
+                Voltar ao topo
+                <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+            </a>
+        </div>
+    </footer>
+
+    <script>
+        /* MENU MOBILE */
+        const menuToggle = document.getElementById("menuToggle");
+        const navLinks = document.getElementById("navLinks");
+
+        menuToggle.addEventListener("click", () => {
+            const isOpen = navLinks.classList.toggle("active");
+            menuToggle.setAttribute("aria-expanded", String(isOpen));
+            menuToggle.setAttribute("aria-label", isOpen ? "Fechar menu" : "Abrir menu");
+            menuToggle.innerHTML = isOpen
+                ? '<i class="fa-solid fa-xmark" aria-hidden="true"></i>'
+                : '<i class="fa-solid fa-bars" aria-hidden="true"></i>';
+        });
+
+        document.querySelectorAll(".nav-links a").forEach(link => {
+            link.addEventListener("click", () => {
+                navLinks.classList.remove("active");
+                menuToggle.setAttribute("aria-expanded", "false");
+                menuToggle.setAttribute("aria-label", "Abrir menu");
+                menuToggle.innerHTML =
+                    '<i class="fa-solid fa-bars" aria-hidden="true"></i>';
+            });
+        });
+
+        /* TEMA CLARO / ESCURO */
+        const themeToggle = document.getElementById("themeToggle");
+        const themeIcon = document.getElementById("themeIcon");
+
+        function applyTheme(theme) {
+            document.documentElement.setAttribute("data-theme", theme);
+            const isDark = theme === "dark";
+
+            themeIcon.className = isDark
+                ? "fa-solid fa-sun"
+                : "fa-solid fa-moon";
+
+            themeToggle.setAttribute(
+                "aria-label",
+                isDark ? "Ativar tema claro" : "Ativar tema escuro"
+            );
+
+            document.querySelector('meta[name="theme-color"]').setAttribute(
+                "content",
+                isDark ? "#0F172A" : "#FFFFFF"
+            );
+        }
+
+        let savedTheme = "light";
+        try {
+            savedTheme = localStorage.getItem("portfolio-theme") || "light";
+        } catch (error) {
+            savedTheme = "light";
+        }
+
+        applyTheme(savedTheme === "dark" ? "dark" : "light");
+
+        themeToggle.addEventListener("click", () => {
+            const currentTheme =
+                document.documentElement.getAttribute("data-theme");
+            const newTheme = currentTheme === "dark" ? "light" : "dark";
+
+            applyTheme(newTheme);
+
+            try {
+                localStorage.setItem("portfolio-theme", newTheme);
+            } catch (error) {
+                /* O tema continua funcionando mesmo se o armazenamento estiver indisponível. */
+            }
+        });
+
+        /* ANIMAÇÃO SUAVE AO ROLAR A PÁGINA */
+        const revealElements = document.querySelectorAll(".reveal");
+        const reduceMotion = window.matchMedia(
+            "(prefers-reduced-motion: reduce)"
+        ).matches;
+
+        if (reduceMotion || !("IntersectionObserver" in window)) {
+            revealElements.forEach(element => element.classList.add("visible"));
+        } else {
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("visible");
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12 });
+
+            revealElements.forEach(element => observer.observe(element));
+        }
+    </script>
+</body>
+</html>
